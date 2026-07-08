@@ -1,0 +1,14 @@
+# fish-roku
+
+A lightweight, zero-dependency Fish shell plugin to control Roku TVs and Streaming Players over the local network using the External Control Protocol (ECP).
+
+## Features
+- **Auto-Discovery & Caching:** Automatically detects whether your target device is a standalone Streaming Player or an integrated Roku TV on first run, caching the state natively.
+- **Adaptive Interface:** Dynamic `--help` menus and autocomplete contexts change based on your device type.
+- **Smart Scopes:** Uses modern Fish variable scopes to ensure network hits only happen when explicitly requested.
+
+## Installation
+
+Using fisher:
+```fish
+fisher install your_github_username/fish-roku
